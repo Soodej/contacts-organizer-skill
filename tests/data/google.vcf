@@ -1,0 +1,50 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Anna Bakker
+N:Bakker;Anna;;;
+EMAIL;TYPE=INTERNET:anna@example.com
+TEL;TYPE=CELL:+31600000001
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Tom Smith
+N:Smith;Tom;;;
+EMAIL;TYPE=INTERNET:tom@example.org
+TEL;TYPE=CELL:+44 7700 900001
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Old Colleague
+N:Colleague;Old;;;
+EMAIL;TYPE=INTERNET:old.colleague@example.net
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Bob Builder
+N:Builder;Bob;;;
+item1.TEL:0031 6 00000009
+item1.X-ABLabel:Mobile
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Bob Builder
+N:Builder;Bob;;;
+TEL;TYPE=CELL:+31 6 00000009
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Name Only
+N:Only;Name;;;
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Voice Mail
+N:;Voice Mail;;;
+TEL:*86
+END:VCARD
