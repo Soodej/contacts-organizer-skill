@@ -1,0 +1,12 @@
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+for (let i = 0; i < 60 && !document.getElementById('status').textContent.includes('saved'); i++) await sleep(100);
+const out = {};
+out.restored = document.querySelectorAll('.row.ticked').length;
+const q = document.getElementById('q'); q.value = 'bob'; q.dispatchEvent(new Event('input'));
+[...document.querySelectorAll('#bulk button')].find(b => b.textContent === 'Tick all shown').click();
+q.value = ''; q.dispatchEvent(new Event('input'));
+document.querySelector('.row[data-id="7c6b2d13"] input[type=checkbox]').click();
+out.hasEdit = !!document.querySelector('.editbtn');
+await sleep(1000);
+out.status = document.getElementById('status').textContent;
+return JSON.stringify(out);
